@@ -1,3 +1,16 @@
+# Work Plan —
+
+## State
+branch: 
+issue-repo: casehubio/work
+status: drained
+project-sha: 
+date: 
+design-repo: 
+design-section-hashes: 
+flyway-next-v: 
+
+## Queue
 - [x] casehubio/work#423 — Issue #423
 - [x] casehubio/work#425 — W2: Candidate check on claim
 - [x] casehubio/work#426 — W2: Assignee check on lifecycle transitions
@@ -13,13 +26,5 @@
 - [x] casehubio/ledger#249 — feat TrustScoreDetail side-channel SPI
 - [x] casehubio/ledger#255 — feat capabilityScoreDetail and dimensionScoreDetail
 - [x] casehubio/ledger#256 — feat override globalScoreDetail in impls
-
-## State
-branch: 
-issue-repo: casehubio/work
-status: drained
-project-sha: 
-date: 
-design-repo: 
-design-section-hashes: 
-flyway-next-v: 
+- [ ] casehubio/work#435 — claim_candidate_check_breaks_consumers
+- [ ] casehubio/work#436 — Spring_Boot_WorkItemApi_implementation
